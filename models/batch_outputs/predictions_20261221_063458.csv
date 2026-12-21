@@ -1,0 +1,101 @@
+PassengerId,prediction,probability,survived_label
+9000,1,0.987,Survived
+9001,1,0.9463,Survived
+9002,1,0.6526,Survived
+9003,1,0.9719,Survived
+9004,1,0.95,Survived
+9005,1,0.7445,Survived
+9006,1,0.9876,Survived
+9007,1,0.9476,Survived
+9008,1,0.7333,Survived
+9009,1,0.7436,Survived
+9010,1,0.7943,Survived
+9011,1,0.7817,Survived
+9012,1,0.4691,Survived
+9013,1,0.9191,Survived
+9014,1,0.5373,Survived
+9015,0,0.2261,Not Survived
+9016,0,0.3289,Not Survived
+9017,1,0.944,Survived
+9018,1,0.4699,Survived
+9019,1,0.9887,Survived
+9020,0,0.4352,Not Survived
+9021,0,0.3326,Not Survived
+9022,1,0.7638,Survived
+9023,1,0.4938,Survived
+9024,1,0.577,Survived
+9025,1,0.9783,Survived
+9026,1,0.5792,Survived
+9027,1,0.708,Survived
+9028,1,0.6516,Survived
+9029,1,0.8655,Survived
+9030,1,0.7183,Survived
+9031,1,0.9894,Survived
+9032,0,0.3899,Not Survived
+9033,1,0.9657,Survived
+9034,1,0.8696,Survived
+9035,1,0.9795,Survived
+9036,1,0.7996,Survived
+9037,1,0.8508,Survived
+9038,1,0.8943,Survived
+9039,1,0.981,Survived
+9040,1,0.8389,Survived
+9041,1,0.9926,Survived
+9042,1,0.9741,Survived
+9043,1,0.9158,Survived
+9044,1,0.6968,Survived
+9045,1,0.9287,Survived
+9046,1,0.5274,Survived
+9047,1,0.7641,Survived
+9048,1,0.6624,Survived
+9049,1,0.4664,Survived
+9050,1,0.9381,Survived
+9051,1,0.9938,Survived
+9052,1,0.6359,Survived
+9053,0,0.3766,Not Survived
+9054,1,0.7222,Survived
+9055,0,0.355,Not Survived
+9056,1,0.5741,Survived
+9057,1,0.5946,Survived
+9058,1,0.985,Survived
+9059,0,0.3635,Not Survived
+9060,1,0.9927,Survived
+9061,1,0.9934,Survived
+9062,1,0.5432,Survived
+9063,0,0.3846,Not Survived
+9064,1,0.8566,Survived
+9065,1,0.9906,Survived
+9066,1,0.5402,Survived
+9067,1,0.9766,Survived
+9068,0,0.2864,Not Survived
+9069,1,0.9917,Survived
+9070,1,0.9305,Survived
+9071,1,0.9192,Survived
+9072,1,0.8827,Survived
+9073,1,0.492,Survived
+9074,1,0.9846,Survived
+9075,1,0.7439,Survived
+9076,1,0.7279,Survived
+9077,0,0.2144,Not Survived
+9078,1,0.7668,Survived
+9079,1,0.913,Survived
+9080,1,0.5731,Survived
+9081,1,0.9673,Survived
+9082,1,0.928,Survived
+9083,1,0.9813,Survived
+9084,1,0.4651,Survived
+9085,1,0.9925,Survived
+9086,1,0.7832,Survived
+9087,1,0.9364,Survived
+9088,0,0.3741,Not Survived
+9089,1,0.988,Survived
+9090,1,0.8784,Survived
+9091,1,0.7097,Survived
+9092,1,0.9902,Survived
+9093,1,0.9921,Survived
+9094,0,0.4103,Not Survived
+9095,1,0.9838,Survived
+9096,1,0.9391,Survived
+9097,1,0.7226,Survived
+9098,0,0.3316,Not Survived
+9099,1,0.9342,Survived
