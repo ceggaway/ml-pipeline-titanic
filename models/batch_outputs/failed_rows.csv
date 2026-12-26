@@ -1,2 +1,2 @@
 original_index,error,PassengerId,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
-99,0,9099,2,"Taylor, Mr. Alice",male,40.2,0,0,SYN44401,12.98,A6,
+97,0,9097,1,"Brown, Miss. John",female,23.3,1,0,SYN76536,57.18,C75,
